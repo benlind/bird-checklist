@@ -32,6 +32,7 @@ export default defineConfig([
     },
     rules: {
       '@typescript-eslint/non-nullable-type-assertion-style': 'off',
+      '@typescript-eslint/no-confusing-void-expression': 'off',
     },
   },
 ])
