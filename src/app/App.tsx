@@ -1,6 +1,6 @@
 import './App.css'
-import Header from './components/Header'
-import Checklist from './components/Checklist'
+import Header from './Header'
+import Checklist from '../features/birdList/BirdList'
 import { StrictMode } from 'react'
 import { Provider } from 'react-redux'
 import store from './store'
