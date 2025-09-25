@@ -1,12 +1,12 @@
 import { useState } from 'react'
 
-type Bird = {
+interface Bird {
   name: string
   checked: boolean
 }
 
 export default function Checklist() {
-  const [birds, setBirds] = useState<Bird[]>([
+  const [birds] = useState<Bird[]>([
     {
       name: 'Belted Kingfisher',
       checked: false,
