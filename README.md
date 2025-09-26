@@ -1,5 +1,12 @@
 # Bird Checklist 🦉
 
-How many have you seen?
+An app for tracking which birds you've seen.
 
-Built using React + TypeScript + Vite
+Built using:
+
+- React
+- TypeScript
+- Redux
+- Vite
+- ESLint
+- Prettier
