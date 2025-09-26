@@ -27,37 +27,20 @@ export const birdListSlice = createSlice({
 
   reducers: {
     add: (state, action: PayloadAction<string>) => {
-      return {
-        ...state,
-        list: [
-          ...state.list,
-          {
-            name: action.payload,
-            checked: false,
-          },
-        ],
-      }
+      state.list.push({
+        name: action.payload,
+        checked: false,
+      })
     },
 
     remove: (state, action: PayloadAction<string>) => {
-      return {
-        ...state,
-        list: state.list.filter((bird) => bird.name !== action.payload),
-      }
+      state.list = state.list.filter((bird) => bird.name !== action.payload)
     },
 
     toggle: (state, action: PayloadAction<string>) => {
-      return {
-        ...state,
-        list: state.list.map((bird) => {
-          if (bird.name === action.payload) {
-            return {
-              ...bird,
-              checked: !bird.checked,
-            }
-          }
-          return bird
-        }),
+      const bird = state.list.find((bird) => bird.name === action.payload)
+      if (bird) {
+        bird.checked = !bird.checked
       }
     },
   },
