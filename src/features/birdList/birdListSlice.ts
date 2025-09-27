@@ -26,10 +26,13 @@ export const birdListSlice = createSlice({
   initialState,
 
   reducers: {
-    add: (state, action: PayloadAction<string>) => {
+    add: (
+      state,
+      action: PayloadAction<{ name: string; checked?: boolean }>,
+    ) => {
       state.list.push({
-        name: action.payload,
-        checked: false,
+        name: action.payload.name,
+        checked: action.payload.checked ?? false,
       })
     },
 

@@ -8,7 +8,7 @@ export default function Checklist() {
 
   function handleSubmit(formData: FormData) {
     const name = formData.get('name') as string
-    dispatch(add(name))
+    dispatch(add({ name }))
   }
 
   return (
