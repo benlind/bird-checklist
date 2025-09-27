@@ -35,6 +35,12 @@ export default function Checklist() {
           </li>
         ))}
       </ul>
+
+      <p>
+        You have seen <strong>{birds.length}</strong> bird
+        {birds.length === 1 ? '' : 's'}
+        {birds.length > 0 && '!'}
+      </p>
     </>
   )
 }
